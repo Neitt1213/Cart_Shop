@@ -1,0 +1,66 @@
+# Simulador de Carrinho de Compras
+
+**Disciplina:** Design Patterns & Clean Code  
+**Projeto:** Carrinho de Compras em PHP
+
+## Integrantes
+
+- **Nome:** Nathan Nogueira Carrara
+- **RA:** 1999644
+
+## Descrição do Projeto
+
+Este projeto é um simulador de carrinho de compras para e-commerce, desenvolvido em PHP puro. Ele segue as boas práticas de organização de código, como PSR-12, e adota os princípios KISS (Keep It Simple, Stupid) e DRY (Don't Repeat Yourself). O projeto não utiliza banco de dados nem frameworks externos, sendo ideal para estudos e demonstrações de conceitos básicos de programação e design patterns.
+
+## Funcionalidades
+
+- **Listagem de Produtos:** Exibe uma lista fixa de produtos disponíveis.
+- **Adição ao Carrinho:** Permite adicionar itens ao carrinho com validação de estoque.
+- **Remoção do Carrinho:** Remove itens do carrinho e devolve ao estoque.
+- **Visualização do Carrinho:** Mostra os itens adicionados, suas quantidades e subtotais.
+- **Cálculo do Total:** Calcula o valor total do carrinho.
+- **Cupom de Desconto:** Suporte ao cupom `DESCONTO10` para desconto fixo de 10%.
+- **Mensagens Amigáveis:** Exibe mensagens claras de erro e sucesso.
+- **Estoque Atualizado:** Atualiza e exibe o estoque após cada operação.
+
+## Como Executar
+
+1. Copie a pasta do projeto para o diretório `htdocs` do XAMPP.
+2. Inicie o servidor Apache pelo painel de controle do XAMPP.
+3. Acesse o projeto no navegador utilizando o endereço:  
+   `http://localhost/cart_shop`
+
+## Exemplos de Uso
+
+- **Adicionar Produto ao Carrinho:**
+  - Entrada: Produto ID=1, Quantidade=2
+  - Saída: Produto adicionado com sucesso, estoque atualizado.
+- **Adicionar Produto com Estoque Insuficiente:**
+  - Entrada: Produto ID=3, Quantidade=10
+  - Saída: Mensagem de erro "Estoque insuficiente".
+- **Remover Produto do Carrinho:**
+  - Entrada: Produto ID=1
+  - Saída: Produto removido, estoque restaurado.
+- **Aplicar Cupom de Desconto:**
+  - Entrada: Cupom `DESCONTO10`
+  - Saída: Total do carrinho reduzido em 10%.
+
+## Estrutura do Projeto
+
+```
+
+src/
+docs/
+  Cart.php
+  index.php
+  Product.php
+README 
+
+```
+
+## Limitações
+
+- Não há persistência de dados (tudo em memória)
+- Não há interface de login/usuário
+- Não há formulários ou inputs dinâmicos
+- Não utiliza frameworks externos
